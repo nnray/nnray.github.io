@@ -106,13 +106,11 @@ pdf("unbiased.pdf", width = 10, height = 5)
 plot_grid(
   ggplot(original) +
     geom_point(aes(x = theta, y = b1_control)) +
-    geom_point(aes(x = theta, y = b1_kalnins), color = "red", size = 3) +
     theme_bw() +
     labs(y = expression(hat(beta[1])), x  = expression(theta)) +
     geom_hline(yintercept = 0, linetype = "dashed"),
   ggplot(original) +
     geom_point(aes(x = theta, y = b2_control)) +
-    geom_point(aes(x = theta, y = b2_kalnins), color = "red", size = 3) +
     theme_bw() +
     labs(y = expression(hat(beta[2])), x  = expression(theta)) +
     geom_hline(yintercept = 0, linetype = "dashed"),
