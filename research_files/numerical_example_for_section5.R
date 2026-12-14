@@ -8,7 +8,7 @@ set.seed(1)
 
 n = 1000
 
-gamma = 0.5; delta = -2; beta = 1
+gamma = 0.5; delta = -3; beta = 1
 
 # generating X and Z such that they're correlated at gamma
 XZ <- mvrnorm(n,
